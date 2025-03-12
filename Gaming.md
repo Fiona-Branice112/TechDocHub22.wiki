@@ -19,8 +19,7 @@ Welcome to the official documentation for Battlegrounds Mobile India ! This wiki
 4️⃣ Drag the game to the Applications folder
 5️⃣ Open Finder → Applications and run the game
 # Logo
-To make your work easier, there are several templates that represent the different information types you can use to write your software documentation.
-When writing your pages, make sure you keep the different types of information clearly separated. This means that you use:
+
 
 | Information type | Description |
  --- | ---
